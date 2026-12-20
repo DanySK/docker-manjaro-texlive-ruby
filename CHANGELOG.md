@@ -1,3 +1,18 @@
+## [16.0.65](https://github.com/DanySK/docker-manjaro-texlive-ruby/compare/16.0.64...16.0.65) (2026-12-20)
+
+### Dependency updates
+
+* **core-deps:** update danysk/manjaro-texlive docker tag to v319 ([8930992](https://github.com/DanySK/docker-manjaro-texlive-ruby/commit/8930992317fc02c91e10c3422ddc8583fd21bce7))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.158 ([94f5544](https://github.com/DanySK/docker-manjaro-texlive-ruby/commit/94f55444ace5e3717ba71019bcf581f2c3b83fd6))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.159 ([a30527b](https://github.com/DanySK/docker-manjaro-texlive-ruby/commit/a30527b41cbed8e80d19bd97c682bdf5989bd616))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.160 ([6174e12](https://github.com/DanySK/docker-manjaro-texlive-ruby/commit/6174e122177c0bee71adad2c9b570461804142e9))
+* **deps:** update node.js to 24.22 ([acf4119](https://github.com/DanySK/docker-manjaro-texlive-ruby/commit/acf4119df9810a1ba1f2c0c35984d601dad8cfce))
+* **deps:** update node.js to v26 ([0b39a27](https://github.com/DanySK/docker-manjaro-texlive-ruby/commit/0b39a279cc1f85c064bd003f08b96bc04dc0bf60))
+
+### Build and continuous integration
+
+* **deps:** update actions/setup-node action to v7.1.0 ([12b46bf](https://github.com/DanySK/docker-manjaro-texlive-ruby/commit/12b46bf4b93e48c0489b57ae23c2ed4accf220d9))
+
 ## [16.0.64](https://github.com/DanySK/docker-manjaro-texlive-ruby/compare/16.0.63...16.0.64) (2026-09-29)
 
 ### Dependency updates
