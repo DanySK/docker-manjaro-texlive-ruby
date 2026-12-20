@@ -1,4 +1,4 @@
-FROM danysk/manjaro-texlive:318.20260925.1750
+FROM danysk/manjaro-texlive:319.20261212.0659
 USER build
 RUN paru -Sy\
     gcc\
